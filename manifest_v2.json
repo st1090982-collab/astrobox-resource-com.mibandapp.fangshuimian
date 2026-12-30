@@ -1,0 +1,72 @@
+{
+  "item": {
+    "id": "com.mibandapp.fangshuimian",
+    "restype": "quick_app",
+    "name": "防睡眠 Anti-Sleep",
+    "description": "專注時別再睡著了。靜止太久自動震動叫醒你：震 2 秒停 1 秒，先按「我醒了」，再依序點 1→2→3→4 才停止。支援繁體中文／简体中文／English。需前景常亮監測，Band 10 已實機測試，其餘機型僅模擬器驗證。",
+    "preview": [
+      "media/preview1.png",
+      "media/preview2.png",
+      "media/preview3.png",
+      "media/preview4.png",
+      "media/IMG_20261230_232848_edit_337849552409384.webp",
+      "media/IMG_20261230_232920_edit_337868763575006.webp",
+      "media/IMG_20261230_232928_edit_337901319420314.jpg",
+      "media/IMG_20261230_232942_edit_337926391159373.jpg",
+      "media/IMG_20261230_232948_edit_337940313704683.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "milittlekuo2737940",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "GitHub",
+      "url": "https://github.com/st1090982-collab/anti-sleep-band",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb11": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb9": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb9p": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb10p": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb11nfc": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    },
+    "xmb10nfc": {
+      "version": "1.7.4",
+      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
+      "versionCode": 20
+    }
+  },
+  "ext": {}
+}
