@@ -1,22 +1,18 @@
 {
   "item": {
-    "id": "com.mibandapp.fangshuimian",
+    "id": "com.milittlekuo2737940.antisleep",
     "restype": "quick_app",
     "name": "防睡眠 Anti-Sleep",
     "description": "專注時別再睡著了。靜止太久自動震動叫醒你：震 2 秒停 1 秒，先按「我醒了」，再依序點 1→2→3→4 才停止。支援繁體中文／简体中文／English。需前景常亮監測，Band 10 已實機測試，其餘機型僅模擬器驗證。",
     "preview": [
-      "media/preview1.png",
-      "media/preview2.png",
-      "media/preview3.png",
-      "media/preview4.png",
-      "media/IMG_20261230_232848_edit_337849552409384.webp",
-      "media/IMG_20261230_232920_edit_337868763575006.webp",
-      "media/IMG_20261230_232928_edit_337901319420314.jpg",
-      "media/IMG_20261230_232942_edit_337926391159373.jpg",
-      "media/IMG_20261230_232948_edit_337940313704683.jpg"
+      "media/preview-01.png",
+      "media/preview-02.png",
+      "media/preview-03.png",
+      "media/preview-04.png",
+      "media/preview-05.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.png",
+    "cover": "media/修正後封面.png",
     "author": [
       {
         "name": "milittlekuo2737940",
@@ -33,39 +29,39 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb11": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb9": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb9p": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb10p": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb11nfc": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     },
     "xmb10nfc": {
-      "version": "1.7.4",
-      "file_name": "downloads/com.mibandapp.fangshuimian.release.1.7.4.rpk",
-      "versionCode": 20
+      "version": "1.7.5",
+      "file_name": "downloads/com.milittlekuo2737940.antisleep.release.1.7.5.rpk",
+      "versionCode": 21
     }
   },
   "ext": {}
